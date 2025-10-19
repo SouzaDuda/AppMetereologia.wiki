@@ -23,3 +23,9 @@ Por exemplo:
 
 ```url
 https://api.open-meteo.com/v1/forecast?latitude=-23.55&longitude=-46.63&hourly=temperature_2m
+```
+<h4>DOCUMENTAÇÃO DA API </h4> 
+https://open-meteo.com/en/docs
+
+<h4>ACESSO À API </h4> 
+https://open-meteo.com
