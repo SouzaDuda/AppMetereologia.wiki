@@ -24,6 +24,39 @@ Por exemplo:
 ```url
 https://api.open-meteo.com/v1/forecast?latitude=-23.55&longitude=-46.63&hourly=temperature_2m
 ```
+
+<h3>Forecast API</h3>
+
+<p>Endpoint principal:</p>
+
+https://api.open-meteo.com/v1/forecast
+
+
+<h3> Descrição: </h3>
+<p> Retorna previsões meteorológicas atuais, horárias e diárias para uma coordenada geográfica.
+É o endpoint mais utilizado e será implementado na aplicação. </p>
+
+<h3>Exemplo de requisição:</h3>
+
+https://api.open-meteo.com/v1/forecast?latitude=-23.55&longitude=-46.63&hourly=temperature_2m,precipitation&timezone=America/Sao_Paulo
+
+
+Principais variáveis suportadas:
+
+- temperature_2m → Temperatura do ar (°C)
+
+- precipitation → Precipitação (mm)
+
+- wind_speed_10m → Velocidade do vento (m/s)
+
+- relative_humidity_2m → Umidade relativa (%)
+
+- cloud_cover → Cobertura de nuvens (%)
+
+- uv_index → Índice UV
+
+- surface_pressure → Pressão atmosférica (hPa)
+
 <h4>DOCUMENTAÇÃO DA API </h4> 
 https://open-meteo.com/en/docs
 
