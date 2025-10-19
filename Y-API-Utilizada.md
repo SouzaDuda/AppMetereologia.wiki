@@ -8,11 +8,11 @@ A Open Meteo API é uma plataforma gratuita e de código aberto que fornece prev
 
 <h3>Funcionalidades Principais</h3>
 
--  **Previsões horárias e diárias** (temperatura, vento, chuva, nuvens, etc.)  
-- **Dados históricos e climáticos**  
-- **Informações sobre marés e ondas**  
-- **Previsão de energia solar e eólica**  
-- **Cobertura global com atualização constante**  
+- Previsões horárias e diárias (temperatura, vento, chuva, nuvens, etc.)  
+- Dados históricos e climático
+- Informações sobre marés e ondas
+- Previsão de energia solar e eólica
+- Cobertura global com atualização constante
 
 
 
