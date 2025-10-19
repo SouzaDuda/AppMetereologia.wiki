@@ -1,6 +1,6 @@
 ## Lista de Widgets do aplicativo
 
-# Tela Principal
+## Tela Principal
 - **TextField**
   - Propósito: Inserir nome da cidade
   - Localização: Topo da tela
@@ -24,7 +24,7 @@
 - **Button** ("Página de créditos sobre API")
   - Propósito: Navegar para página de créditos da API
 
-# Tela de Previsão de 7 Dias
+## Tela de Previsão de 7 Dias
 - **AppBar / Row**
   - **IconButton** (seta de voltar)
     - Propósito: Voltar para a tela anterior
@@ -33,7 +33,7 @@
 - **ListView / Column com Containers**
   - Propósito: Exibir cada dia da previsão de 7 dias
 
-# Tela de Créditos
+## Tela de Créditos
 - **AppBar / Row**
   - **IconButton** (seta de voltar)
     - Propósito: Voltar para a tela anterior
