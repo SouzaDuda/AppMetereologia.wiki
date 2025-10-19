@@ -1,1 +1,0 @@
-##Explicação sobre a API
