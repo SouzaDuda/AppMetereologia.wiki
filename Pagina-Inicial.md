@@ -4,8 +4,13 @@
  ㅤUm detalhe importante é que o nome da localidade deve estar em Inglês e indicar o país do lugar.Após pesquisar, O Ícone muda de acordo com o local, e as informações são apresentadas no Card de acordo com o título de cada um. Há também o Botão para a Página de Créditos da API.</p>
 
 <h3>Protótipo > Aplicação > Resultado Final</h3>
-<img width="300" height="640" alt="Protótipo Pagina Inicial" src="https://github.com/user-attachments/assets/5cbfc454-b3af-46e9-8eba-c87b02f34083" display:inline-block; width:45%; margin: 5px;/>
-<img width="400" height="640" alt="Protótipo Pagina Inicial" src="https://github.com/user-attachments/assets/f08b5162-ed5d-4e66-bc15-750d3dfd90fa" display:inline-block; width:45%; margin: 10px;/>
+<div align:center>
+<img width="300" height="640" alt="Protótipo página inicial" src="https://github.com/user-attachments/assets/5cbfc454-b3af-46e9-8eba-c87b02f34083" display:inline-block; width:45%; margin: 5px;/>
+<img width="400" height="640" alt="Protótipo página inicial" src="https://github.com/user-attachments/assets/f08b5162-ed5d-4e66-bc15-750d3dfd90fa" display:inline-block; width:45%; margin: 10px;/>
+<br><br>
+<img width="400" height="640" alt="Resultado Final, sem resultado da página inicial" src="https://github.com/SouzaDuda/AppMetereologia/blob/main/IMG_AppOpenMeteo/PagInicial/ImgBase.png" display:inline-block; width:45%; margin: 10px;/>
+<img width="400" height="640" alt="Resultado Final, com resultado da página inicial" src="https://github.com/SouzaDuda/AppMetereologia/blob/main/IMG_AppOpenMeteo/PagInicial/ImgResultado.png" display:inline-block; width:45%; margin: 10px;/>
+</div>
 <br>
 
 <h3>Codificação</h3>
